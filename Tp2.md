@@ -54,8 +54,10 @@ public class Tree {
 		}else {
 			return hasElem2(value, n.getRight());
 		}
+	}	
+              public boolean isEmpty() {
+		return this.getR()==null;
 	}
-
 }
 //
 package prog3;
