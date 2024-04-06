@@ -41,6 +41,20 @@ public class Tree {
 	public TreeNode getR() {
 		return this.root;
 	}
+	public boolean hasElem2(Integer value) {
+		return hasElem2(value,this.root);
+	}
+	private boolean hasElem2(Integer value, TreeNode n) {
+		if( n == null) {
+			return false;
+		}else if(n.getValue().equals(value)) {
+			return true;
+		}else if(n.getValue()>value){
+			return hasElem2(value, n.getLeft());
+		}else {
+			return hasElem2(value, n.getRight());
+		}
+	}
 
 }
 //
